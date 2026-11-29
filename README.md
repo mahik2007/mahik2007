@@ -205,7 +205,7 @@
 
 <img src="https://img.shields.io/badge/IIT%20PATNA-BS--MS%20AI%20%26%20Cybersecurity-512DA8?style=for-the-badge" />
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/SEMESTER%201%20CPI-9.2-9B5DE5?style=for-the-badge" />
 
