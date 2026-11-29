@@ -1,6 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Mahima%20Kumari&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&textBg=false"/>
 
 <br>
+<br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1A103C,50:512DA8,100:9B5DE5&text=MAHIMA%20KUMARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Cybersecurity%20%7C%20Software%20Development&descSize=16&descAlignY=58&animation=twinkling" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=B794F6&center=true&vCenter=true&width=650&lines=AI+%26+Cybersecurity+Undergraduate+%40+IIT+Patna;Aspiring+Software+Developer;Exploring+AI%2C+ML+%26+Generative+AI;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating" />
+
 <div align="center">
 
  <img
@@ -8,7 +16,28 @@
     alt="Profile Views"
   />
 
+  <a href="https://github.com/mahik2007?tab=followers">
+<img src="https://img.shields.io/github/followers/mahik2007?label=FOLLOWERS&style=for-the-badge&color=7B2CBF" />
+</a>
+
+<a href="https://github.com/mahik2007?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-6C63FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br>
+<br>
+
+<a href="https://mahik2007.github.io/mahima-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-9B5DE5?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/mahimakumari261207/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 </div>
+
+<br>
 <br>
 
 ## 📌 About Me
@@ -24,63 +53,23 @@
 - 🤝 Open to **collaborating on projects, hackathons, open-source initiatives, and technology-driven ideas**.
 
 
-## 🎓 Academic Highlights
-
-- 🏅 **9.2 CPI** — Semester 1, IIT Patna
-- 📚 **88%** — Class XII, ICSE
-- 📚 **93%** — Class X, ICSE
-- 🎓 **BS-MS Artificial Intelligence & Cybersecurity** — IIT Patna
-
-
-## 🧠 My Focus Areas
-
-- AI & Machine Learning
-- Cybersecurity
-- Web & Frontend Development
-- UI/UX Design
-- Data Science & Analytics
-- Hackathons & Innovation
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/mahik2007">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mahik2007&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="mahik2007's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=mahik2007&theme=radical&hide_border=true&cache_seconds=86400" alt="mahik2007's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=mahik2007&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mahima Kumari's GitHub Trophies" />
-</p>
-
-<!-- GitHub Contribution Snake -->
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/mahik2007/mahik2007/output/github-contribution-grid-snake-dark.svg"
-    alt="Mahima's GitHub Contribution Snake"
-    width="100%"
-  />
-</p>
 
 <br>
 
-<!-- 3D GitHub Contribution Graph -->
-<div align="center">
-  <img
-    src="./profile-3d-contrib/profile-green-animate.svg"
-    alt="Mahima's 3D GitHub Contribution Graph"
-    width="100%"
-  />
-</div>
+<!-- ================= TECH STACK ================= -->
 
-<br>
+<h2 align="center">⚡ TECH ARSENAL</h2>
 
+<h3 align="center">Programming & Web</h3>
 
-## 🛠️ Languages & Tools
 <p align="center">
-  <a href="https://github.com/mahik2007">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mahik2007&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+</p>
+
+<h3 align="center">AI & Development Tools</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,supabase,vercel&theme=dark" />
 </p>
 
 ## 🛠️ Tech Stack
@@ -151,6 +140,48 @@
 </p>
 
 
+<br>
+<h3 align="center">AI Exploration</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-7B2CBF?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-512DA8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-9B5DE5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Science-6A4C93?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cybersecurity-3C096C?style=for-the-badge&logo=kalilinux&logoColor=white" />
+</p>
+
+<h3 align="center">AI Tools</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+<br>
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahik2007&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B794F6&icon_color=9B5DE5&text_color=E6EDF3&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahik2007&theme=midnight-purple&hide_border=true&background=0D1117&ring=9B5DE5&fire=B794F6&currStreakLabel=B794F6" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahik2007&layout=compact&hide_border=true&bg_color=0D1117&title_color=B794F6&text_color=E6EDF3&langs_count=8" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=mahik2007&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+
+</div>
+
+
 ## 🔗 Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/mahimakumari261207/">
@@ -170,7 +201,13 @@
 
 ### ⭐ Thanks for visiting my profile!
 
-**Mahima Kumari · IIT Patna · AI & Cybersecurity**
+<div align="center">
+
+<img src="https://img.shields.io/badge/IIT%20PATNA-BS--MS%20AI%20%26%20Cybersecurity-512DA8?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SEMESTER%201%20CPI-9.2-9B5DE5?style=for-the-badge" />
 
 </div>
 
@@ -185,4 +222,10 @@
 </picture>
 
 <p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+
+<div>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:512DA8,100:9B5DE5&height=110&section=footer" width="100%" />
+
+</div>
+
 
