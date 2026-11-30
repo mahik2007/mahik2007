@@ -140,52 +140,54 @@ An AI-assisted concept for auditing advertising claims, scoring risk, suggesting
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mahik2007/COMET-M1"><img src="https://img.shields.io/badge/03_%2F_COMET-SOURCE_CODE-9333EA?style=for-the-badge&labelColor=241032" alt="COMET source code" /></a>
+<a href="https://github.com/mahik2007/StudySync"><img src="https://img.shields.io/badge/03_%2F_STUDYSYNC-SOURCE_CODE-9333EA?style=for-the-badge&labelColor=241032" alt="StudySync source code" /></a>
 
-### 🪐 COMET
-**Multi-Agent Research & Planning**
+### 📚 StudySync
+**Smart Study Tracker Dashboard**
 
-A research and planning workspace for student and business workflows, bringing together source intelligence and evidence-grounded reports.
+A gamified academic productivity suite with Pomodoro focus sessions, habit streaks, task management, study analytics, goal milestones, achievements and an academic calendar.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square" />
 
-[↗ Explore repository](https://github.com/mahik2007/COMET-M1)
+[↗ Live experience](https://mahik2007.github.io/StudySync) · [Source code](https://github.com/mahik2007/StudySync)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mahik2007/AAPDASETU-Offline-flood-alert"><img src="https://img.shields.io/badge/04_%2F_AAPDASETU-SOURCE_CODE-A21CAF?style=for-the-badge&labelColor=241032" alt="AAPDASETU source code" /></a>
+<a href="https://github.com/mahik2007/Student-career-kit"><img src="https://img.shields.io/badge/04_%2F_STUDENT_CAREER_KIT-SOURCE_CODE-A21CAF?style=for-the-badge&labelColor=241032" alt="Student Career Kit source code" /></a>
 
-### 🌊 AAPDASETU
-**Offline-First Flood Alert · Hackathon MVP**
+### 🎓 Student Career Kit
+**Create Once. Apply Everywhere.**
 
-Exploring offline-first flood alerts, shelter discovery, safe routing, SOS workflows and relief-resource prioritization. *Prototype only — not an official emergency-alert service.*
+A career-preparation workspace for students and freshers, designed around a reusable career profile and six application tools: ATS resume, cover letter, LinkedIn content, outreach email, project descriptions and GitHub README drafts.
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
-[↗ Explore repository](https://github.com/mahik2007/AAPDASETU-Offline-flood-alert)
+[↗ Live experience](https://mahik2007.github.io/Student-career-kit/) · [Source code](https://github.com/mahik2007/Student-career-kit)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://esc-study-companion-web.onrender.com/"><img src="https://img.shields.io/badge/05_%2F_ESC-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="ESC live project" /></a>
+<a href="https://shecurityapp.netlify.app/"><img src="https://img.shields.io/badge/05_%2F_SHEcurity-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="Shecurity live project" /></a>
 
-### 📚 Enhanced Study Companion
-**Adaptive Learning Workspace**
+### 🛡️ Shecurity
+**Discreet, AI-Assisted Personal Safety**
 
-A study companion with diagnostic quizzes, mastery tracking, personalized study plans, AI-assisted learning workflows and file-based study support.
+A safety-focused web app disguised as a calculator, with on-device scream detection using TensorFlow.js/YAMNet, a live danger meter, dual verification, duress PIN, evidence capture with SHA-256 hashing and location sharing. Built for HERHACK 2026.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
 
-[↗ Live experience](https://esc-study-companion-web.onrender.com/) · [Source code](https://github.com/mahik2007/ESC---Enhanced-Study-Companion)
+[↗ Live experience](https://shecurityapp.netlify.app/) · [Source code](https://github.com/mahik2007/SHEcurity-)
 
 </td>
 <td width="50%" valign="top">
