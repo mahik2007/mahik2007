@@ -1,179 +1,281 @@
-<!--
-  GitHub Profile README — mahik2007
-  Theme: Purple Aurora | Pink · Violet · Orchid
--->
+<!-- ═══════════════════════════════════════════════════════════════
+     MAHIMA KUMARI · GITHUB PROFILE
+     Visual identity: Orchid / Amethyst / Midnight
+════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Mahima%20Kumari&fontSize=54&fontColor=fff&fontAlignY=38&desc=AI%20%26%20Cybersecurity%20%7C%20Building%20with%20curiosity&descSize=16&descAlignY=60&animation=twinkling&color=0:1B102B,35:54236F,70:A855F7,100:F0ABFC" />
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=E9B7FF&center=true&vCenter=true&width=720&lines=AI+%26+Cybersecurity+student+at+IIT+Patna;Exploring+AI%2C+GenAI+and+software+development;Turning+ideas+into+working+projects;Learn.+Build.+Test.+Improve." alt="Typing introduction" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:160B2E,25:3B155C,55:8B2FC9,78:D946EF,100:FF8ACB&text=MAHIMA%20KUMARI&fontSize=56&fontColor=FFFFFF&stroke=F4B8FF&strokeWidth=1&animation=twinkling&fontAlignY=48&desc=Curious%20mind.%20Builder's%20hands.%20Future-focused%20ideas.&descSize=15&descAlignY=70" width="100%" alt="Mahima Kumari — AI and Cybersecurity student" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mahik2007&label=PROFILE%20VIEWS&color=9B59B6&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/mahik2007?tab=followers"><img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&logo=github&label=FOLLOWERS&color=C084FC" alt="GitHub followers" /></a>
-<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-D946EF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2600&pause=750&color=F0ABFC&center=true&vCenter=true&width=760&lines=AI+%26+Cybersecurity+%40+IIT+Patna;I+turn+curiosity+into+working+projects;Exploring+AI%2C+GenAI+%26+software+engineering;Building+things+that+solve+real+problems" alt="Animated introduction" />
 
 <br/><br/>
 
-<a href="https://mahik2007.github.io/mahima-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-7E22CE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mahimakumari261207/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C026D3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://mahik2007.github.io/mahima-portfolio/"><img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-21102F?style=for-the-badge&labelColor=8B2FC9" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mahimakumari261207/"><img src="https://img.shields.io/badge/LET'S_CONNECT-21102F?style=for-the-badge&logo=linkedin&logoColor=F0ABFC&labelColor=C026D3" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOS-21102F?style=for-the-badge&logo=github&logoColor=F0ABFC&labelColor=7E22CE" alt="Repositories" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mahik2007&style=for-the-badge&color=8B2FC9&label=PROFILE+VISITORS" alt="Profile visitors" />
+<img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&color=C026D3&labelColor=21102F&logo=github&label=FOLLOWERS" alt="GitHub followers" />
 
 </div>
 
----
-
-## ✨ About Me
-
-Hey! I'm an **Artificial Intelligence & Cybersecurity undergraduate at IIT Patna** interested in building useful, thoughtful technology.
-
-- 🎓 Studying in the **BS-MS programme in AI & Cybersecurity at IIT Patna**.
-- 💻 Building web applications and experimenting with AI-powered products.
-- 🧠 Exploring **Artificial Intelligence, Generative AI, machine learning, data science and cybersecurity**.
-- 🛠️ Learning by shipping projects, testing ideas and improving how things work.
-- 🌱 Currently strengthening my **Python, problem-solving and Data Structures & Algorithms** foundations.
-- 🤝 Open to meaningful collaborations, hackathons and beginner-friendly open-source contributions.
-
-I enjoy the space where **engineering, creativity and real-world problem solving** meet.
-
-## 🪻 Tech I Work With
-
-*Technologies and tools I've used across projects and hands-on experiments; this list isn't a claim of equal proficiency in every item.*
+<br/>
 
 <div align="center">
 
-**Languages & Web**
-
-<img src="https://skillicons.dev/icons?i=python,html,css,js,react,tailwind&theme=dark" alt="Python, HTML, CSS, JavaScript, React and Tailwind CSS" />
-
-**Backend, Data & Mapping**
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,sqlite,supabase&theme=dark" alt="FastAPI, Django, SQLite and Supabase" />
-<br/>
-<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
-<img src="https://img.shields.io/badge/REST%20APIs-7C3AED?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" alt="Google Earth Engine" />
-
-**Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,figma&theme=dark" alt="Git, GitHub, VS Code, Vercel, Netlify and Figma" />
-
-**AI & Creative Tools**
-
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" alt="Claude" />
-<img src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
-<img src="https://img.shields.io/badge/Antigravity-6D28D9?style=for-the-badge" alt="Antigravity" />
-<img src="https://img.shields.io/badge/Adobe%20Firefly-FF3B7A?style=for-the-badge" alt="Adobe Firefly" />
+### ────  ✧  A LITTLE ABOUT ME  ✧  ────
 
 </div>
 
-## 💜 Featured Projects
+<table>
+<tr>
+<td width="58%" valign="middle">
 
-A selection of projects from my GitHub. The badges indicate the project stack, not a proficiency ranking.
+### Hey, I'm Mahima! 💗
 
-### 1. AIRWISE — Urban Air Quality Intelligence
-An air-quality platform with bilingual English/Hindi support, pollutant dashboards, data provenance, an AI assistant, personalized daily planning and commute-emissions comparison.
+I'm an **AI & Cybersecurity undergraduate at IIT Patna**, fascinated by the intersection of intelligent systems, thoughtful design and practical engineering.
 
-<a href="https://airwisee.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-Open-D946EF?style=for-the-badge&logo=netlify&logoColor=white" alt="AIRWISE live demo" /></a>
-<a href="https://github.com/mahik2007/AIRWISE"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="AIRWISE source code" /></a>
+I love taking an idea from *“what if?”* to a working product — exploring the problem, building the interface, connecting the logic and refining the experience.
+
+- 🎓 BS-MS · Artificial Intelligence & Cybersecurity · IIT Patna
+- 🧩 Interested in AI applications, web development and cybersecurity
+- 🛠️ Learning through projects, hackathons and experimentation
+- 🌱 Currently sharpening Python, DSA and software engineering fundamentals
+- 💬 Always happy to exchange ideas and collaborate
+
+**My little philosophy:** Build with curiosity. Engineer with intention. Keep improving.
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="https://github.com/mahik2007.png" width="190" alt="Mahima's GitHub avatar" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BASED_ON-CURIOSITY-3B155C?style=for-the-badge" alt="Curiosity" />
 <br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Netlify%20Functions-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify Functions" />
-
-### 2. BrandProof AI — Brand Governance & Ad-Claim Audit
-A tool concept for reviewing advertising claims, assigning risk scores, suggesting safer revisions and supporting an approval workflow with a SHA-256 proof vault.
-
-<a href="https://github.com/mahik2007/BrandProof-AI"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="BrandProof AI source code" /></a>
+<img src="https://img.shields.io/badge/POWERED_BY-COFFEE_%26_IDEAS-8B2FC9?style=for-the-badge" alt="Coffee and ideas" />
 <br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/AI%20Integration-9333EA?style=flat-square" alt="AI integration" />
-<img src="https://img.shields.io/badge/Testing-6D28D9?style=flat-square" alt="Testing" />
+<img src="https://img.shields.io/badge/FOCUSED_ON-BUILDING-D946EF?style=for-the-badge" alt="Building" />
 
-### 3. COMET — Multi-Agent Research & Planning Workspace
-A research and planning workspace designed to support student and business workflows with source intelligence and evidence-grounded reports.
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/mahik2007/COMET-M1"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="COMET source code" /></a>
 <br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 
-### 4. AAPDASETU — Offline-First Flood Alert
-A hackathon MVP exploring offline-first flood alerts, shelter discovery, safe routing, SOS workflows and relief-resource prioritization. **This is a prototype, not an official emergency-alert service.**
+<div align="center">
 
-<a href="https://github.com/mahik2007/AAPDASETU-Offline-flood-alert"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="AAPDASETU source code" /></a>
+### ────  ✧  MY TECH UNIVERSE  ✧  ────
+
+*Tools I've worked with across projects and experiments — always learning, always expanding.*
+
 <br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
 
-### 5. ESC — Enhanced Study Companion
-An adaptive study companion featuring diagnostic quizzes, mastery tracking, personalized study plans, AI-assisted learning workflows and file-based study support.
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,tailwind,fastapi,django,sqlite,supabase,git,github,vscode,vercel,netlify,figma&perline=8&theme=dark" alt="Technology stack icons" />
 
-<a href="https://esc-study-companion-web.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-Open-D946EF?style=for-the-badge&logo=render&logoColor=white" alt="ESC live demo" /></a>
-<a href="https://github.com/mahik2007/ESC---Enhanced-Study-Companion"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="ESC source code" /></a>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI_&_GENAI-8B2FC9?style=for-the-badge" alt="AI and GenAI" />
+<img src="https://img.shields.io/badge/REST_APIs-6D28D9?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/LEAFLET-C026D3?style=for-the-badge" alt="Leaflet" />
+<img src="https://img.shields.io/badge/GOOGLE_EARTH_ENGINE-9333EA?style=for-the-badge" alt="Google Earth Engine" />
+<img src="https://img.shields.io/badge/GEMINI-7E22CE?style=for-the-badge" alt="Gemini" />
+<img src="https://img.shields.io/badge/FIGMA_&_STITCH-A21CAF?style=for-the-badge" alt="Figma and Stitch" />
+
+</div>
+
 <br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 
-### 6. TripWise — Split Your Expenses Wisely
+<div align="center">
+
+### ────  ✧  THINGS I'VE BUILT  ✧  ────
+
+*Less talking about ideas. More building them.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://airwisee.netlify.app/"><img src="https://img.shields.io/badge/01_%2F_AIRWISE-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="AIRWISE live project" /></a>
+
+### 🌫️ AIRWISE
+**Urban Air Quality Intelligence**
+
+A bilingual air-quality experience with pollutant dashboards, data provenance, an AI assistant, personal daily planning and commute-emissions comparison.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+
+[↗ Live experience](https://airwisee.netlify.app/) · [Source code](https://github.com/mahik2007/AIRWISE)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahik2007/BrandProof-AI"><img src="https://img.shields.io/badge/02_%2F_BRANDPROOF_AI-SOURCE_CODE-C026D3?style=for-the-badge&labelColor=241032" alt="BrandProof AI source code" /></a>
+
+### 🛡️ BrandProof AI
+**Brand Governance & Ad-Claim Audit**
+
+An AI-assisted concept for auditing advertising claims, scoring risk, suggesting safer wording and supporting approvals with a SHA-256 proof vault.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_INTEGRATION-9333EA?style=flat-square" />
+
+[↗ Explore repository](https://github.com/mahik2007/BrandProof-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahik2007/COMET-M1"><img src="https://img.shields.io/badge/03_%2F_COMET-SOURCE_CODE-9333EA?style=for-the-badge&labelColor=241032" alt="COMET source code" /></a>
+
+### 🪐 COMET
+**Multi-Agent Research & Planning**
+
+A research and planning workspace for student and business workflows, bringing together source intelligence and evidence-grounded reports.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+
+[↗ Explore repository](https://github.com/mahik2007/COMET-M1)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahik2007/AAPDASETU-Offline-flood-alert"><img src="https://img.shields.io/badge/04_%2F_AAPDASETU-SOURCE_CODE-A21CAF?style=for-the-badge&labelColor=241032" alt="AAPDASETU source code" /></a>
+
+### 🌊 AAPDASETU
+**Offline-First Flood Alert · Hackathon MVP**
+
+Exploring offline-first flood alerts, shelter discovery, safe routing, SOS workflows and relief-resource prioritization. *Prototype only — not an official emergency-alert service.*
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+
+[↗ Explore repository](https://github.com/mahik2007/AAPDASETU-Offline-flood-alert)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://esc-study-companion-web.onrender.com/"><img src="https://img.shields.io/badge/05_%2F_ESC-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="ESC live project" /></a>
+
+### 📚 Enhanced Study Companion
+**Adaptive Learning Workspace**
+
+A study companion with diagnostic quizzes, mastery tracking, personalized study plans, AI-assisted learning workflows and file-based study support.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+
+[↗ Live experience](https://esc-study-companion-web.onrender.com/) · [Source code](https://github.com/mahik2007/ESC---Enhanced-Study-Companion)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://trip-wise-green.vercel.app/"><img src="https://img.shields.io/badge/06_%2F_TRIPWISE-LIVE_PROJECT-C026D3?style=for-the-badge&labelColor=241032" alt="TripWise live project" /></a>
+
+### ✈️ TripWise
+**Split Your Expenses Wisely**
+
 A group-travel expense manager for creating trips, tracking shared expenses, splitting costs, reviewing summaries and settling balances, with a Gemini-powered chatbot.
 
-<a href="https://trip-wise-green.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Open-D946EF?style=for-the-badge&logo=vercel&logoColor=white" alt="TripWise live demo" /></a>
-<a href="https://github.com/mahik2007/TripWise"><img src="https://img.shields.io/badge/Source%20Code-GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="TripWise source code" /></a>
-<br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white" />
 
-## 🌱 What I'm Focusing On
+[↗ Live experience](https://trip-wise-green.vercel.app/) · [Source code](https://github.com/mahik2007/TripWise)
 
-- Strengthening Python and Data Structures & Algorithms.
-- Deepening my understanding of AI and cybersecurity fundamentals.
-- Improving software engineering practices: clean structure, reliable functionality and testing.
-- Building projects that solve clearly defined problems.
-
-## 📈 GitHub at a Glance
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahik2007&show_icons=true&hide_border=true&bg_color=1B102B&title_color=E9B7FF&icon_color=D946EF&text_color=FCE7F3&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahik2007&theme=midnight-purple&hide_border=true&background=1B102B&ring=D946EF&fire=F0ABFC&currStreakLabel=E9B7FF" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahik2007&layout=compact&hide_border=true&bg_color=1B102B&title_color=E9B7FF&text_color=FCE7F3&langs_count=8" alt="Most used languages" />
+<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_MY_REPOSITORIES-241032?style=for-the-badge&logo=github&logoColor=F0ABFC&labelColor=8B2FC9" alt="View all repositories" /></a>
 
 </div>
 
-## 💌 Let's Connect
+<br/>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/mahimakumari261207/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C026D3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://mahik2007.github.io/mahima-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/mahik2007"><img src="https://img.shields.io/badge/GitHub-Follow-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+### ────  ✧  MY GITHUB IN MOTION  ✧  ────
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahik2007&show_icons=true&hide_border=true&bg_color=160B2E&title_color=F0ABFC&icon_color=D946EF&text_color=FCE7F3&rank_icon=github" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahik2007&theme=midnight-purple&hide_border=true&background=160B2E&ring=E879F9&fire=F9A8D4&currStreakLabel=F0ABFC" alt="GitHub streak" />
 
 <br/><br/>
 
-*Thanks for stopping by — always learning, always building.* 💜
+<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahik2007&bg_color=160B2E&color=F0ABFC&line=D946EF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1B102B,40:54236F,75:A855F7,100:F0ABFC" />
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahik2007&theme=midnight_purple" width="80%" alt="GitHub profile summary" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### ────  ✧  WHAT'S NEXT?  ✧  ────
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+🌱 **LEARN**
+
+Python · DSA · AI foundations
+
+</td>
+<td align="center" width="33%">
+
+⚡ **BUILD**
+
+Useful products · Better systems
+
+</td>
+<td align="center" width="33%">
+
+🔭 **EXPLORE**
+
+Cybersecurity · GenAI · Open source
+
+</td>
+</tr>
+</table>
+
+### LET'S MAKE SOMETHING MEANINGFUL.
+
+<a href="https://www.linkedin.com/in/mahimakumari261207/"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-C026D3?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://mahik2007.github.io/mahima-portfolio/"><img src="https://img.shields.io/badge/Portfolio-See_my_work-7E22CE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
+
+<br/><br/>
+
+*Thanks for visiting my little corner of GitHub.* 💜
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:160B2E,35:3B155C,70:8B2FC9,100:F472B6" width="100%" alt="Purple pink wave footer" />
 
 </div>
