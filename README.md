@@ -55,8 +55,8 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 </td>
 <td width="42%" align="center" valign="middle">
 
-<a href="https://github.com/mahik2007/mahik2007/blob/main/assets/mahima-github-developer-card.jpg">
-  <img src="https://raw.githubusercontent.com/mahik2007/mahik2007/main/assets/mahima-github-developer-card.jpg" width="320" alt="Mahima Kumari's pink-purple vertical GitHub developer ID card" />
+<a href="https://github.com/mahik2007/mahik2007/blob/main/assets/mahima-github-developer-card-motion.gif">
+  <img src="https://raw.githubusercontent.com/mahik2007/mahik2007/main/assets/mahima-github-developer-card-motion.gif" width="320" alt="Mahima Kumari's pink-purple vertical GitHub developer ID card" />
 </a>
 
 <br/><br/>
@@ -232,7 +232,13 @@ A group-travel expense manager for creating trips, tracking shared expenses, spl
 <br/><br/>
 
 <a href="https://github.com/mahik2007">
-  <img width="92%" src="https://ghchart.rshah.org/D946EF/mahik2007" alt="Mahima's GitHub contribution calendar" />
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahik2007&bg_color=160B2E&color=F0ABFC&line=D946EF&point=FF8ACB&area_color=8B2FC9&hide_border=true" alt="Pink and purple GitHub contribution activity graph" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/mahik2007">
+  <img width="92%" src="https://ghchart.rshah.org/C026D3/mahik2007" alt="Mahima's GitHub contribution calendar" />
 </a>
 
 <br/>
