@@ -11,7 +11,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2600&pause=750&color=F0ABFC&center=true&vCenter=true&width=760&lines=AI+%26+Cybersecurity+%40+IIT+Patna;I+turn+curiosity+into+working+projects;Exploring+AI%2C+GenAI+%26+software+engineering;Building+things+that+solve+real+problems" alt="Animated introduction" />
 
-<br/><br/>
+<br/>
 
 <a href="https://mahik2007.github.io/mahima-portfolio/"><img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-21102F?style=for-the-badge&labelColor=8B2FC9" alt="Portfolio" /></a>
 &nbsp;
@@ -19,7 +19,7 @@
 &nbsp;
 <a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOS-21102F?style=for-the-badge&logo=github&logoColor=F0ABFC&labelColor=7E22CE" alt="Repositories" /></a>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=mahik2007&style=for-the-badge&color=8B2FC9&label=PROFILE+VISITORS" alt="Profile visitors" />
 <img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&color=C026D3&labelColor=21102F&logo=github&label=FOLLOWERS" alt="GitHub followers" />
