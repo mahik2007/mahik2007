@@ -55,7 +55,9 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="https://github.com/mahik2007.png" width="190" alt="Mahima's GitHub avatar" />
+<a href="https://github.com/mahik2007/mahik2007/blob/main/assets/mahima-github-developer-card.jpg">
+  <img src="https://raw.githubusercontent.com/mahik2007/mahik2007/main/assets/mahima-github-developer-card.jpg" width="320" alt="Mahima Kumari's pink-purple vertical GitHub developer ID card" />
+</a>
 
 <br/><br/>
 
