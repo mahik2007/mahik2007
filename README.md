@@ -229,7 +229,12 @@ A group-travel expense manager for creating trips, tracking shared expenses, spl
 
 <br/><br/>
 
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahik2007&bg_color=160B2E&color=F0ABFC&line=D946EF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
+<a href="https://github.com/mahik2007">
+  <img width="92%" src="https://ghchart.rshah.org/D946EF/mahik2007" alt="Mahima's GitHub contribution calendar" />
+</a>
+
+<br/>
+<sub>Contribution calendar · Pink-purple theme · Click to view GitHub activity</sub>
 
 <br/><br/>
 
