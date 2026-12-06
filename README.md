@@ -90,113 +90,14 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://airwisee.netlify.app/"><img src="https://img.shields.io/badge/01_%2F_AIRWISE-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="AIRWISE live project" /></a>
-
-### 🌫️ AIRWISE
-**Urban Air Quality Intelligence**
-
-A bilingual (English/Hindi) air-quality platform that turns pollutant data into practical guidance, with forecast dashboards, grounded AI assistance, indoor-air tips and lower-emission commute comparisons.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-
-[↗ Live experience](https://airwisee.netlify.app/) · [Source code](https://github.com/mahik2007/AIRWISE)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/mahik2007/BrandProof-AI"><img src="https://img.shields.io/badge/02_%2F_BRANDPROOF_AI-SOURCE_CODE-C026D3?style=for-the-badge&labelColor=241032" alt="BrandProof AI source code" /></a>
-
-### 🛡️ BrandProof AI
-**Brand Governance & Ad-Claim Audit**
-
-A brand-governance tool that checks ad claims against brand rules, scores risk, suggests corrections and records approved decisions in a SHA-256 proof vault.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/AI_INTEGRATION-9333EA?style=flat-square" />
-
-[↗ Explore repository](https://github.com/mahik2007/BrandProof-AI)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/mahik2007/StudySync"><img src="https://img.shields.io/badge/03_%2F_STUDYSYNC-SOURCE_CODE-9333EA?style=for-the-badge&labelColor=241032" alt="StudySync source code" /></a>
-
-### 📚 StudySync
-**Smart Study Tracker Dashboard**
-
-A study-planning dashboard combining Pomodoro focus sessions, habit streaks, task tracking, progress analytics, goals and achievements.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square" />
-
-[↗ Live experience](https://mahik2007.github.io/StudySync) · [Source code](https://github.com/mahik2007/StudySync)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/mahik2007/Student-career-kit"><img src="https://img.shields.io/badge/04_%2F_STUDENT_CAREER_KIT-SOURCE_CODE-A21CAF?style=for-the-badge&labelColor=241032" alt="Student Career Kit source code" /></a>
-
-### 🎓 Student Career Kit
-**Create Once. Apply Everywhere.**
-
-A career toolkit for students and freshers: build one reusable profile, then prepare ATS resumes, cover letters, LinkedIn content, outreach emails, project summaries and GitHub READMEs.
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-
-[↗ Live experience](https://mahik2007.github.io/Student-career-kit/) · [Source code](https://github.com/mahik2007/Student-career-kit)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://shecurityapp.netlify.app/"><img src="https://img.shields.io/badge/05_%2F_SHEcurity-LIVE_PROJECT-D946EF?style=for-the-badge&labelColor=241032" alt="Shecurity live project" /></a>
-
-### 🛡️ Shecurity
-**Discreet, AI-Assisted Personal Safety**
-
-A discreet personal-safety app disguised as a calculator. It combines on-device scream detection, dual-signal verification, a duress PIN, evidence hashing and location sharing. Built for HERHACK 2026.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
-
-[↗ Live experience](https://shecurityapp.netlify.app/) · [Source code](https://github.com/mahik2007/SHEcurity-)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://trip-wise-green.vercel.app/"><img src="https://img.shields.io/badge/06_%2F_TRIPWISE-LIVE_PROJECT-C026D3?style=for-the-badge&labelColor=241032" alt="TripWise live project" /></a>
-
-### ✈️ TripWise
-**Split Your Expenses Wisely**
-
-A group-trip expense manager to organize travelers, log shared costs, split expenses, see who owes whom and settle balances, with an optional Gemini-powered assistant.
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white" />
-
-[↗ Live experience](https://trip-wise-green.vercel.app/) · [Source code](https://github.com/mahik2007/TripWise)
-
-</td>
-</tr>
-</table>
+| Project | What it does |
+|---|---|
+| 🌫️ **[AIRWISE](https://github.com/mahik2007/AIRWISE)** · [Live](https://airwisee.netlify.app/) | Bilingual air-quality insights, forecasts and AI-guided daily recommendations |
+| 🛡️ **[BrandProof AI](https://github.com/mahik2007/BrandProof-AI)** | Audits advertising claims, scores brand risk and records approvals |
+| 📚 **[StudySync](https://github.com/mahik2007/StudySync)** · [Live](https://mahik2007.github.io/StudySync) | Study planner with focus sessions, habit tracking and progress analytics |
+| 🎓 **[Student Career Kit](https://github.com/mahik2007/Student-career-kit)** · [Live](https://mahik2007.github.io/Student-career-kit/) | Six tools for resumes, cover letters, LinkedIn and application content |
+| 💗 **[Shecurity](https://github.com/mahik2007/SHEcurity-)** · [Live](https://shecurityapp.netlify.app/) | Discreet personal-safety app with on-device sound detection and emergency sharing |
+| ✈️ **[TripWise](https://github.com/mahik2007/TripWise)** · [Live](https://trip-wise-green.vercel.app/) | Group travel expense tracking, bill splitting and balance settlement |
 
 <div align="center">
 
@@ -212,8 +113,9 @@ A group-trip expense manager to organize travelers, log shared costs, split expe
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahik2007&show_icons=true&hide_border=true&bg_color=160B2E&title_color=F0ABFC&icon_color=D946EF&text_color=FCE7F3&rank_icon=github" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahik2007&theme=midnight-purple&hide_border=true&background=160B2E&ring=E879F9&fire=F9A8D4&currStreakLabel=F0ABFC" alt="GitHub streak" />
+<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/mahik2007?tab=followers"><img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&color=C026D3&labelColor=241032&logo=github&logoColor=white" alt="GitHub followers" /></a>
+<img src="https://img.shields.io/github/last-commit/mahik2007/mahik2007?style=for-the-badge&color=9333EA&labelColor=241032" alt="Last profile repository update" />
 
 <br/><br/>
 
