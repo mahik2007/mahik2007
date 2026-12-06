@@ -109,26 +109,39 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 <div align="center">
 
-### ────  ✧  MY GITHUB IN MOTION  ✧  ────
+<img src="https://img.shields.io/badge/✦_THE_COMMIT_CHRONICLE-160B2E?style=for-the-badge&labelColor=8B2FC9" alt="The Commit Chronicle" />
 
-<br/>
+### A year of ideas, commits & little wins ✨
 
-<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-<a href="https://github.com/mahik2007?tab=followers"><img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&color=C026D3&labelColor=241032&logo=github&logoColor=white" alt="GitHub followers" /></a>
-<img src="https://img.shields.io/github/last-commit/mahik2007/mahik2007?style=for-the-badge&color=9333EA&labelColor=241032" alt="Last profile repository update" />
+<sub>Every square is a day I showed up to build, learn or experiment.</sub>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" bgcolor="#160B2E">
+
+<a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/mahik2007?tab=followers"><img src="https://img.shields.io/github/followers/mahik2007?style=for-the-badge&color=F472B6&labelColor=321044&logo=github&logoColor=white" alt="GitHub followers" /></a>
+<img src="https://img.shields.io/github/last-commit/mahik2007/mahik2007?style=for-the-badge&color=A855F7&labelColor=321044" alt="Last profile repository update" />
 
 <br/><br/>
 
 <a href="https://github.com/mahik2007">
-  <img width="92%" src="https://ghchart.rshah.org/C026D3/mahik2007" alt="Mahima's GitHub contribution calendar" />
+  <img width="100%" src="https://ghchart.rshah.org/F472B6/mahik2007" alt="Mahima's pink contribution calendar" />
 </a>
 
 <br/>
-<sub>Contribution calendar · Pink-purple theme · Click to view GitHub activity</sub>
 
-<br/><br/>
+<sub>✧ Quiet consistency creates remarkable things ✧</sub>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahik2007&theme=midnight_purple" width="80%" alt="GitHub profile summary" />
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahik2007&theme=midnight_purple" width="88%" alt="GitHub profile summary" />
 
 </div>
 
