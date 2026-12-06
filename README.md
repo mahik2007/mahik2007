@@ -151,51 +151,73 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 ### ✦ THE NEXT CHAPTER
 
-<sub>THREE DIRECTIONS. ONE CONTINUOUS JOURNEY.</sub>
+<sub>LEARN WITH INTENTION &nbsp; ✦ &nbsp; BUILD WITH PURPOSE &nbsp; ✦ &nbsp; EXPLORE WITHOUT LIMITS</sub>
+
+<br/>
 
 <table>
 <tr>
-<td align="center" width="33%" bgcolor="#21102F">
+<td align="center" width="33%" bgcolor="#1B102B">
 
-<img src="https://img.shields.io/badge/01-LEARN-C084FC?style=for-the-badge&labelColor=321044" alt="01 Learn" />
+<img src="https://img.shields.io/badge/01_·_FOUNDATION-C084FC?style=for-the-badge&labelColor=321044" alt="01 Foundation" />
 
-### 🌱 Deepen the roots
+<br/>
 
-Python &nbsp;·&nbsp; DSA
+### 🌱 LEARN
 
-AI foundations
+**Make the basics powerful.**
 
-<sub>Stronger fundamentals, one concept at a time.</sub>
+Python · DSA · AI foundations
 
-</td>
-<td align="center" width="33%" bgcolor="#291039">
+<br/>
 
-<img src="https://img.shields.io/badge/02-BUILD-E879F9?style=for-the-badge&labelColor=421052" alt="02 Build" />
-
-### ⚡ Turn ideas real
-
-Useful products
-
-Reliable systems
-
-<sub>Thoughtful interfaces backed by working engineering.</sub>
+<sub>→ Understand deeply</sub>
 
 </td>
-<td align="center" width="33%" bgcolor="#321044">
+<td align="center" width="33%" bgcolor="#281039">
 
-<img src="https://img.shields.io/badge/03-EXPLORE-F9A8D4?style=for-the-badge&labelColor=50145F" alt="03 Explore" />
+<img src="https://img.shields.io/badge/02_·_CREATION-E879F9?style=for-the-badge&labelColor=421052" alt="02 Creation" />
 
-### 🔭 Follow curiosity
+<br/>
 
-Cybersecurity
+### ⚡ BUILD
 
-GenAI &nbsp;·&nbsp; Open source
+**Turn curiosity into craft.**
 
-<sub>Discover new problems worth solving.</sub>
+Useful products · Reliable systems
+
+<br/>
+
+<sub>→ Design. Engineer. Test.</sub>
+
+</td>
+<td align="center" width="33%" bgcolor="#351044">
+
+<img src="https://img.shields.io/badge/03_·_DISCOVERY-F9A8D4?style=for-the-badge&labelColor=50145F" alt="03 Discovery" />
+
+<br/>
+
+### 🔭 EXPLORE
+
+**Stay curious. Stay open.**
+
+Cybersecurity · GenAI · Open source
+
+<br/>
+
+<sub>→ Find the next challenge</sub>
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MY_MINDSET-CURIOSITY_→_CREATION_→_IMPACT-8B2FC9?style=for-the-badge&labelColor=1B102B" alt="Curiosity to creation to impact" />
+
+<br/>
+
+<sub>Not just collecting skills — learning to create things that matter.</sub>
 
 ### LET'S MAKE SOMETHING MEANINGFUL.
 
