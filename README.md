@@ -36,7 +36,7 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="100%" valign="middle">
 
 ### Hey, I'm Mahima! 💗
 
@@ -53,21 +53,7 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 **My little philosophy:** Build with curiosity. Engineer with intention. Keep improving.
 
 </td>
-<td width="42%" align="center" valign="middle">
 
-<a href="https://github.com/mahik2007/mahik2007/blob/main/assets/mahima-github-developer-card-motion.gif">
-  <img src="https://raw.githubusercontent.com/mahik2007/mahik2007/main/assets/mahima-github-developer-card-motion.gif" width="320" alt="Mahima Kumari's pink-purple vertical GitHub developer ID card" />
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/BASED_ON-CURIOSITY-3B155C?style=for-the-badge" alt="Curiosity" />
-<br/>
-<img src="https://img.shields.io/badge/POWERED_BY-COFFEE_%26_IDEAS-8B2FC9?style=for-the-badge" alt="Coffee and ideas" />
-<br/>
-<img src="https://img.shields.io/badge/FOCUSED_ON-BUILDING-D946EF?style=for-the-badge" alt="Building" />
-
-</td>
 </tr>
 </table>
 
