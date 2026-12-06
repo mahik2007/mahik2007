@@ -99,7 +99,7 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 ### 🌫️ AIRWISE
 **Urban Air Quality Intelligence**
 
-A bilingual air-quality experience with pollutant dashboards, data provenance, an AI assistant, personal daily planning and commute-emissions comparison.
+A bilingual (English/Hindi) air-quality platform that turns pollutant data into practical guidance, with forecast dashboards, grounded AI assistance, indoor-air tips and lower-emission commute comparisons.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -115,7 +115,7 @@ A bilingual air-quality experience with pollutant dashboards, data provenance, a
 ### 🛡️ BrandProof AI
 **Brand Governance & Ad-Claim Audit**
 
-An AI-assisted concept for auditing advertising claims, scoring risk, suggesting safer wording and supporting approvals with a SHA-256 proof vault.
+A brand-governance tool that checks ad claims against brand rules, scores risk, suggests corrections and records approved decisions in a SHA-256 proof vault.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
@@ -133,7 +133,7 @@ An AI-assisted concept for auditing advertising claims, scoring risk, suggesting
 ### 📚 StudySync
 **Smart Study Tracker Dashboard**
 
-A gamified academic productivity suite with Pomodoro focus sessions, habit streaks, task management, study analytics, goal milestones, achievements and an academic calendar.
+A study-planning dashboard combining Pomodoro focus sessions, habit streaks, task tracking, progress analytics, goals and achievements.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
@@ -150,7 +150,7 @@ A gamified academic productivity suite with Pomodoro focus sessions, habit strea
 ### 🎓 Student Career Kit
 **Create Once. Apply Everywhere.**
 
-A career-preparation workspace for students and freshers, designed around a reusable career profile and six application tools: ATS resume, cover letter, LinkedIn content, outreach email, project descriptions and GitHub README drafts.
+A career toolkit for students and freshers: build one reusable profile, then prepare ATS resumes, cover letters, LinkedIn content, outreach emails, project summaries and GitHub READMEs.
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -168,7 +168,7 @@ A career-preparation workspace for students and freshers, designed around a reus
 ### 🛡️ Shecurity
 **Discreet, AI-Assisted Personal Safety**
 
-A safety-focused web app disguised as a calculator, with on-device scream detection using TensorFlow.js/YAMNet, a live danger meter, dual verification, duress PIN, evidence capture with SHA-256 hashing and location sharing. Built for HERHACK 2026.
+A discreet personal-safety app disguised as a calculator. It combines on-device scream detection, dual-signal verification, a duress PIN, evidence hashing and location sharing. Built for HERHACK 2026.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -185,7 +185,7 @@ A safety-focused web app disguised as a calculator, with on-device scream detect
 ### ✈️ TripWise
 **Split Your Expenses Wisely**
 
-A group-travel expense manager for creating trips, tracking shared expenses, splitting costs, reviewing summaries and settling balances, with a Gemini-powered chatbot.
+A group-trip expense manager to organize travelers, log shared costs, split expenses, see who owes whom and settle balances, with an optional Gemini-powered assistant.
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
