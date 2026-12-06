@@ -94,7 +94,7 @@ I build AI-driven products, combining user research, Figma prototyping and front
 | 🌫️ **[AIRWISE](https://github.com/mahik2007/AIRWISE)** · [Live](https://airwisee.netlify.app/) | Gemini-powered air-quality assistant with AQI dashboard and everyday guidance |
 | 🛡️ **[Shecurity](https://github.com/mahik2007/SHEcurity-)** · [Live](https://shecurityapp.netlify.app/) | Personal-safety app with on-device scream detection, evidence capture and location sharing |
 | 📚 **[StudySync](https://github.com/mahik2007/StudySync)** · [Live](https://mahik2007.github.io/StudySync) | Study dashboard for habits, tasks, Pomodoro focus and progress analytics |
-| ✨ **[BrandProof AI](https://github.com/mahik2007/BrandProof-AI)** · [Live](https://brandproof-ai.vercel.app/) | Brand-policy and claim verification with audit, review and proof workflows |
+| ✨ **[BrandProof AI](https://github.com/mahik2007/BrandProof-AI)** | Brand-policy and claim verification with audit, review and proof workflows |
 | 🎓 **[Student Career Kit](https://github.com/mahik2007/Student-career-kit)** | Career toolkit generating resumes, cover letters, LinkedIn content, recruiter emails and READMEs from one profile |
 
 <div align="center">
