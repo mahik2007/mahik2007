@@ -218,12 +218,6 @@ A group-trip expense manager to organize travelers, log shared costs, split expe
 <br/><br/>
 
 <a href="https://github.com/mahik2007">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahik2007&bg_color=160B2E&color=F0ABFC&line=D946EF&point=FF8ACB&area_color=8B2FC9&hide_border=true" alt="Pink and purple GitHub contribution activity graph" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/mahik2007">
   <img width="92%" src="https://ghchart.rshah.org/C026D3/mahik2007" alt="Mahima's GitHub contribution calendar" />
 </a>
 
