@@ -40,17 +40,16 @@
 
 ### Hey, I'm Mahima! 💗
 
-I'm an **AI & Cybersecurity undergraduate at IIT Patna**, fascinated by the intersection of intelligent systems, thoughtful design and practical engineering.
+**AI & Cybersecurity undergraduate at IIT Patna · Machine Learning & AI Intern · Product Builder**
 
-I love taking an idea from *“what if?”* to a working product — exploring the problem, building the interface, connecting the logic and refining the experience.
+I build AI-driven products, combining user research, Figma prototyping and frontend development to turn ideas into usable experiences.
 
-- 🎓 BS-MS · Artificial Intelligence & Cybersecurity · IIT Patna
-- 🧩 Interested in AI applications, web development and cybersecurity
-- 🛠️ Learning through projects, hackathons and experimentation
-- 🌱 Currently sharpening Python, DSA and software engineering fundamentals
-- 💬 Always happy to exchange ideas and collaborate
+- 🎓 BS–MS, AI & Cybersecurity · IIT Patna (2025–2030)
+- 💼 Machine Learning & AI Intern · Skill Nexis
+- 🏆 CodeStar 30 National Finalist — **24th of 1,092 teams**
+- 🌱 Exploring AI/ML, cybersecurity and product development
 
-**My little philosophy:** Build with curiosity. Engineer with intention. Keep improving.
+**My approach:** Understand the problem. Design thoughtfully. Build and improve.
 
 </td>
 
@@ -67,16 +66,16 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,react,tailwind,fastapi,django,sqlite,supabase,git,github,vscode,vercel,netlify,figma&perline=8&theme=dark" alt="Technology stack icons" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,tailwind,git,github,vscode,figma&perline=8&theme=dark" alt="Python, HTML, CSS, JavaScript, React, Tailwind CSS, Git, GitHub, VS Code and Figma" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/AI_&_GENAI-8B2FC9?style=for-the-badge" alt="AI and GenAI" />
-<img src="https://img.shields.io/badge/REST_APIs-6D28D9?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/LEAFLET-C026D3?style=for-the-badge" alt="Leaflet" />
-<img src="https://img.shields.io/badge/GOOGLE_EARTH_ENGINE-9333EA?style=for-the-badge" alt="Google Earth Engine" />
-<img src="https://img.shields.io/badge/GEMINI-7E22CE?style=for-the-badge" alt="Gemini" />
-<img src="https://img.shields.io/badge/FIGMA_&_STITCH-A21CAF?style=for-the-badge" alt="Figma and Stitch" />
+<img src="https://img.shields.io/badge/AI_&_ML-8B2FC9?style=for-the-badge" alt="AI and machine learning" />
+<img src="https://img.shields.io/badge/DATA_ANALYSIS-6D28D9?style=for-the-badge" alt="Data analysis" />
+<img src="https://img.shields.io/badge/GENAI-9333EA?style=for-the-badge" alt="Generative AI" />
+<img src="https://img.shields.io/badge/CYBERSECURITY-7E22CE?style=for-the-badge" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/IAM_&_AWS_FUNDAMENTALS-C026D3?style=for-the-badge" alt="IAM and AWS fundamentals" />
+<img src="https://img.shields.io/badge/UI%2FUX_&_USER_RESEARCH-A21CAF?style=for-the-badge" alt="UI UX and user research" />
 
 </div>
 
@@ -90,18 +89,49 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 </div>
 
-| Project | What it does |
+| Project | Snapshot |
 |---|---|
-| 🌫️ **[AIRWISE](https://github.com/mahik2007/AIRWISE)** · [Live](https://airwisee.netlify.app/) | Bilingual air-quality insights, forecasts and AI-guided daily recommendations |
-| 🛡️ **[BrandProof AI](https://github.com/mahik2007/BrandProof-AI)** | Audits advertising claims, scores brand risk and records approvals |
-| 📚 **[StudySync](https://github.com/mahik2007/StudySync)** · [Live](https://mahik2007.github.io/StudySync) | Study planner with focus sessions, habit tracking and progress analytics |
-| 🎓 **[Student Career Kit](https://github.com/mahik2007/Student-career-kit)** · [Live](https://mahik2007.github.io/Student-career-kit/) | Six tools for resumes, cover letters, LinkedIn and application content |
-| 💗 **[Shecurity](https://github.com/mahik2007/SHEcurity-)** · [Live](https://shecurityapp.netlify.app/) | Discreet personal-safety app with on-device sound detection and emergency sharing |
-| ✈️ **[TripWise](https://github.com/mahik2007/TripWise)** · [Live](https://trip-wise-green.vercel.app/) | Group travel expense tracking, bill splitting and balance settlement |
+| 🌫️ **[AIRWISE](https://github.com/mahik2007/AIRWISE)** · [Live](https://airwisee.netlify.app/) | Gemini-powered air-quality assistant with AQI dashboard and everyday guidance |
+| 🛡️ **[Shecurity](https://github.com/mahik2007/SHEcurity-)** · [Live](https://shecurityapp.netlify.app/) | Personal-safety app with on-device scream detection, evidence capture and location sharing |
+| 📚 **[StudySync](https://github.com/mahik2007/StudySync)** · [Live](https://mahik2007.github.io/StudySync) | Study dashboard for habits, tasks, Pomodoro focus and progress analytics |
+| ✨ **[BrandProof AI](https://github.com/mahik2007/BrandProof-AI)** · [Live](https://brandproof-ai.vercel.app/) | Brand-policy and claim verification with audit, review and proof workflows |
+| 🎓 **[Student Career Kit](https://github.com/mahik2007/Student-career-kit)** | Career toolkit generating resumes, cover letters, LinkedIn content, recruiter emails and READMEs from one profile |
 
 <div align="center">
 
 <a href="https://github.com/mahik2007?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_MY_REPOSITORIES-241032?style=for-the-badge&logo=github&logoColor=F0ABFC&labelColor=8B2FC9" alt="View all repositories" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### ✦ EXPERIENCE & HIGHLIGHTS
+
+<table>
+<tr>
+<td width="50%" valign="top" bgcolor="#21102F">
+
+**💼 EXPERIENCE**
+
+**Machine Learning & AI Intern** · Skill Nexis  
+Remote · Nov–Dec 2026
+
+</td>
+<td width="50%" valign="top" bgcolor="#321044">
+
+**🏆 RECOGNITION**
+
+**CodeStar 30 National Finalist**  
+24th place · 1,092 teams  
+Team Leader · VeriBrand AI
+
+</td>
+</tr>
+</table>
+
+<sub>Certifications: Tata Group (Cybersecurity Analyst & Data Analytics simulations) · Certified Ethical Hacker — WsCube Tech · Cybersecurity Workshop</sub>
 
 </div>
 
