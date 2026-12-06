@@ -149,29 +149,49 @@ I love taking an idea from *“what if?”* to a working product — exploring t
 
 <div align="center">
 
-### ────  ✧  WHAT'S NEXT?  ✧  ────
+### ✦ THE NEXT CHAPTER
+
+<sub>THREE DIRECTIONS. ONE CONTINUOUS JOURNEY.</sub>
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="33%" bgcolor="#21102F">
 
-🌱 **LEARN**
+<img src="https://img.shields.io/badge/01-LEARN-C084FC?style=for-the-badge&labelColor=321044" alt="01 Learn" />
 
-Python · DSA · AI foundations
+### 🌱 Deepen the roots
+
+Python &nbsp;·&nbsp; DSA
+
+AI foundations
+
+<sub>Stronger fundamentals, one concept at a time.</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" bgcolor="#291039">
 
-⚡ **BUILD**
+<img src="https://img.shields.io/badge/02-BUILD-E879F9?style=for-the-badge&labelColor=421052" alt="02 Build" />
 
-Useful products · Better systems
+### ⚡ Turn ideas real
+
+Useful products
+
+Reliable systems
+
+<sub>Thoughtful interfaces backed by working engineering.</sub>
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" bgcolor="#321044">
 
-🔭 **EXPLORE**
+<img src="https://img.shields.io/badge/03-EXPLORE-F9A8D4?style=for-the-badge&labelColor=50145F" alt="03 Explore" />
 
-Cybersecurity · GenAI · Open source
+### 🔭 Follow curiosity
+
+Cybersecurity
+
+GenAI &nbsp;·&nbsp; Open source
+
+<sub>Discover new problems worth solving.</sub>
 
 </td>
 </tr>
